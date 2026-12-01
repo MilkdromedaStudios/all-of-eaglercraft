@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # all-of-eaglercraft
 
 A collection of single-file, offline Eaglercraft builds and clients. Download any `.html` file and open it in a recent Chrome, Edge or Firefox; no server or other files are needed. WASM builds need a browser with WebAssembly GC support.
@@ -44,3 +45,6 @@ Two sources were published as a web folder (an `index.html` plus `classes.js`, `
 
 - **Precision Client 1.5.2**: `classes.js` and `eagswebrtc.js` are inlined, the integrated-server worker runs from a Blob, and the asset overrides, font and background are data URIs. Five of the eleven texture packs are embedded (Default Old, Default 1.17+, Bare Bones, Nebula, Rhedd), because all eleven would put the file over GitHub's 100 MB limit. Only the pack you pick is decoded at launch. The `file://` refusal and the arc.io widget were removed. The missing `records/wait.mp3` override was dropped.
 - **EaglercraftX 1.10.2**: `classes.js` is inlined and `assets.epk` is decoded from an embedded copy at launch. The `file://` refusal and the Google Analytics tag were removed.
+=======
+# FIND MORE AT https://drive.google.com/drive/folders/1S405_0KWmbdr4b70FosYeZx17_6zyHtr
+>>>>>>> origin/main
